@@ -46,6 +46,7 @@ Java-разработчик в финтехе, 5+ лет. Строю разра�
 | **Spending Tracker** | [Android](https://github.com/Terpsihoransk/spending-tracker-android) · [бэкенд](https://github.com/Terpsihoransk/spending_tracker) — сделано с агентами, работает 6+ месяцев без инцидентов | Kotlin · Compose · PostgreSQL |
 | **[KitchenFlow](https://github.com/Terpsihoransk/KitchenFlow)** | Планировщик покупок для семьи: рецепты, план на неделю, общий список с приглашениями | Kotlin · Compose · Firestore |
 | **[NeuroHeapRuBert](https://github.com/Terpsihoransk/NeuroHeapRuBert)** | Классификация банковских отзывов: тональность и темы на ruBERT, хранение в PostgreSQL | Python · Transformers · PostgreSQL |
+| **[WhisperRig](https://github.com/Terpsihoransk/WhisperRig)** | Панель управления kate-server и сервисами: метрики, службы, Docker, диспетчер, YouTrack, OpenCode и «Джарвис» в вебе и Android-приложении | Python · FastAPI · React · Kotlin |
 
 PurView, JavaTrener, Period Calendar и остальные — [chernyshova.tech/projects](https://chernyshova.tech/projects).
 
@@ -53,12 +54,12 @@ PurView, JavaTrener, Period Calendar и остальные — [chernyshova.tech
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Terpsihoransk&show_icons=true&hide=stars%2Cissues%2Ccontribs&rank_icon=github&custom_title=%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C&card_width=440&bg_color=0b0f14&title_color=e9f1f7&text_color=9fb0c0&icon_color=7fd4ff&border_color=22303d">
-    <img alt="Статистика GitHub" src="https://github-readme-stats.vercel.app/api?username=Terpsihoransk&show_icons=true&hide=stars%2Cissues%2Ccontribs&rank_icon=github&custom_title=%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C&card_width=440&bg_color=f7fbff&title_color=0b2545&text_color=5b6b7c&icon_color=f5822a&border_color=dce8f2">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-salesp07.vercel.app/api?username=Terpsihoransk&show_icons=true&hide=stars%2Cissues%2Ccontribs&rank_icon=github&custom_title=%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C&card_width=440&bg_color=0b0f14&title_color=e9f1f7&text_color=9fb0c0&icon_color=7fd4ff&border_color=22303d">
+    <img alt="Статистика GitHub" src="https://github-readme-stats-salesp07.vercel.app/api?username=Terpsihoransk&show_icons=true&hide=stars%2Cissues%2Ccontribs&rank_icon=github&custom_title=%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C&card_width=440&bg_color=f7fbff&title_color=0b2545&text_color=5b6b7c&icon_color=f5822a&border_color=dce8f2">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Terpsihoransk&layout=compact&langs_count=6&custom_title=%D0%AF%D0%B7%D1%8B%D0%BA%D0%B8&card_width=380&bg_color=0b0f14&title_color=e9f1f7&text_color=9fb0c0&border_color=22303d">
-    <img alt="Языки" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Terpsihoransk&layout=compact&langs_count=6&custom_title=%D0%AF%D0%B7%D1%8B%D0%BA%D0%B8&card_width=380&bg_color=f7fbff&title_color=0b2545&text_color=5b6b7c&border_color=dce8f2">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Terpsihoransk&layout=compact&langs_count=6&custom_title=%D0%AF%D0%B7%D1%8B%D0%BA%D0%B8&card_width=380&bg_color=0b0f14&title_color=e9f1f7&text_color=9fb0c0&border_color=22303d">
+    <img alt="Языки" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Terpsihoransk&layout=compact&langs_count=6&custom_title=%D0%AF%D0%B7%D1%8B%D0%BA%D0%B8&card_width=380&bg_color=f7fbff&title_color=0b2545&text_color=5b6b7c&border_color=dce8f2">
   </picture>
 </p>
 
