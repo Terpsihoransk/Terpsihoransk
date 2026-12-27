@@ -46,7 +46,7 @@ Java-разработчик в финтехе, 5+ лет. Строю разра�
 | **Spending Tracker** | [Android](https://github.com/Terpsihoransk/spending-tracker-android) · [бэкенд](https://github.com/Terpsihoransk/spending_tracker) — сделано с агентами, работает 6+ месяцев без инцидентов | Kotlin · Compose · PostgreSQL |
 | **[KitchenFlow](https://github.com/Terpsihoransk/KitchenFlow)** | Планировщик покупок для семьи: рецепты, план на неделю, общий список с приглашениями | Kotlin · Compose · Firestore |
 | **[NeuroHeapRuBert](https://github.com/Terpsihoransk/NeuroHeapRuBert)** | Классификация банковских отзывов: тональность и темы на ruBERT, хранение в PostgreSQL | Python · Transformers · PostgreSQL |
-| **[WhisperRig](https://github.com/Terpsihoransk/WhisperRig)** | Панель управления kate-server и сервисами: метрики, службы, Docker, диспетчер, YouTrack, OpenCode и «Джарвис» в вебе и Android-приложении | Python · FastAPI · React · Kotlin |
+| **[WhisperRig](https://github.com/Terpsihoransk/WhisperRig)** | Панель управления сервером и его сервисами: метрики, службы, Docker, диспетчер, YouTrack, OpenCode и «Джарвис» в вебе и Android-приложении | Python · FastAPI · React · Kotlin |
 
 PurView, JavaTrener, Period Calendar и остальные — [chernyshova.tech/projects](https://chernyshova.tech/projects).
 
